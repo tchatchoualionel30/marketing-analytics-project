@@ -1,10 +1,10 @@
-# 🛍️ Advanced Marketing Analytics Suite: Attribution & Segmentation
+#  Advanced Marketing Analytics Suite: Attribution & Segmentation
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue)](https://www.python.org/)
 [![Streamlit](https://img.shields.io/badge/Frontend-Streamlit-red)](https://streamlit.io/)
 [![Power BI](https://img.shields.io/badge/Integration-Power%20BI-yellow)](https://powerbi.microsoft.com/)
 
-## 📋 Executive Summary
+##  Executive Summary
 Ce projet est une démonstration de **"Marketing Science"** appliquée, conçue pour répondre aux exigences des cabinets de conseil data  et du Retail de Luxe .
 
 Il dépasse l'analyse descriptive traditionnelle pour proposer des modèles **prescriptifs** et **prédictifs** :
@@ -38,7 +38,7 @@ Traitement des avis clients (Compatible avec le dataset Kaggle *Amazon Reviews*)
 * Transformation de texte non-structuré en score de polarité (-1 à +1).
 * Catégorisation automatique : Positif / Neutre / Négatif.
 
-## 🚀 Guide d'Installation
+##  Guide d'Installation
 
 ```bash
 # 1. Cloner le dépôt
