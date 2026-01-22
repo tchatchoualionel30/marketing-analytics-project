@@ -1,0 +1,16 @@
+# Ignorer l'environnement virtuel
+venv_marketing/
+__pycache__/
+
+# Ignorer les gros datasets Kaggle (l'utilisateur doit les télécharger lui-même)
+*.csv
+*.xlsx
+*.zip
+
+# Ignorer les fichiers systèmes Mac/Windows
+.DS_Store
+Thumbs.db
+
+# Exceptions : On veut quand même garder les fichiers d'export exemples s'ils existent
+!powerbi_rfm.csv
+!powerbi_nlp_export.csv
